@@ -12,7 +12,7 @@ authors = ["Marc Pardo <p13marc@gmail.com>"]
 # Shared deps. Member crates inherit via `dep.workspace = true`.
 [workspace.dependencies]
 libc = "0.2"
-nix = { version = "0.31", features = ["socket", "mman", "poll", "net", "ioctl", "sched"] }
+nix = { version = "0.32", features = ["socket", "mman", "poll", "net", "ioctl", "sched"] }
 thiserror = "2"
 tracing = { version = "0.1", default-features = false, features = ["std"] }
 bitflags = "2"
@@ -22,7 +22,7 @@ futures-core = { version = "0.3", default-features = false, features = ["std"] }
 crossbeam-channel = "0.5"
 etherparse = "0.21"
 pcap-file = "2"
-metrics = "0.24"
+metrics = "0.25"
 
 # Flow & session tracking lives in the flowscope crate
 # (https://github.com/p13marc/flowscope). Pulled in via netring's
